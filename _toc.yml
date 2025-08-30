@@ -1,0 +1,11 @@
+# Table of contents
+# Learn more at https://jupyterbook.org/customize/toc.html
+
+format: jb-book
+root: intro # Trang chính (file intro.md)
+chapters:
+- file: markdown  # Thêm chương từ markdown.md
+- file: notebooks  # Thêm từ notebooks.ipynb
+- file: ten_file_moi  # Thêm file mới (không cần đuôi .md hoặc .ipynb)
+format: jb-book
+root: intro  
